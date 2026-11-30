@@ -1,5 +1,5 @@
 {
-  "version": "2.13.2",
+  "version": "2.13.3",
   "releasedAt": "2026-11-30",
   "features": [
     "update-check",
@@ -126,6 +126,9 @@
     "wuxi-three-area-linked-budget",
     "global-decorated-heading-overlap-fix",
     "mobile-card-button-text-wrapping",
-    "all-tabs-responsive-layout-hardening"
+    "all-tabs-responsive-layout-hardening",
+    "wuxi-taxi-four-leg-itemized-fares",
+    "wuxi-transport-chinese-taxi-memos",
+    "wuxi-linked-transport-budget-two-person-split"
   ]
 }
