@@ -1,5 +1,5 @@
 {
-  "version": "2.13.1",
+  "version": "2.13.2",
   "releasedAt": "2026-11-30",
   "features": [
     "update-check",
@@ -123,6 +123,9 @@
     "unified-visual-heading-card-button-hierarchy",
     "dec-31-wuxi-three-area-huishan-sanyang-nanchang",
     "wuxi-rail-targets-0940-1800-unbooked",
-    "wuxi-three-area-linked-budget"
+    "wuxi-three-area-linked-budget",
+    "global-decorated-heading-overlap-fix",
+    "mobile-card-button-text-wrapping",
+    "all-tabs-responsive-layout-hardening"
   ]
 }
