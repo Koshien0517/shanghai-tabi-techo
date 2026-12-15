@@ -1,6 +1,6 @@
 {
-  "version": "2.13.4",
-  "releasedAt": "2026-12-05",
+  "version": "2.14.0",
+  "releasedAt": "2026-12-15",
   "features": [
     "update-check",
     "today-and-next",
@@ -48,12 +48,7 @@
     "wuxi-balanced-route-dec31",
     "wuxi-linked-transport-and-budget-recalculation",
     "wuxi-optional-sanfengqiao-and-food-guide",
-    "dec30-yuyuan-paid-garden",
-    "dec30-yuyuan-ticket-budget-and-timing",
-    "jan1-yuyuan-fallback-itinerary",
-    "linked-dec30-jan1-route-selection",
     "yuyuan-ticket-counted-once-in-budget",
-    "jan1-afternoon-yuyuan-fallback",
     "itinerary-progress-status",
     "offline-travel-quick-card",
     "linked-budget-and-rail-fare",
@@ -130,8 +125,11 @@
     "wuxi-taxi-four-leg-itemized-fares",
     "wuxi-transport-chinese-taxi-memos",
     "wuxi-linked-transport-budget-two-person-split",
-    "wuxi-provisional-g7088-d955-dec16-reference-not-booked",
-    "wuxi-day-route-adjusted-for-1734-return",
-    "dumplings-dec31-dinner-mapo-tofu-jan1-lunch"
+    "jan1-fixed-yuyuan-and-90min-first-congress",
+    "dec31-short-wuxi-g7279-provisional",
+    "recommended-modes-per-leg",
+    "daily-budget-linked-to-itinerary",
+    "admissions-itemized-280-yuan",
+    "dec30-mapo-tofu-dec31-dumplings"
   ]
 }
