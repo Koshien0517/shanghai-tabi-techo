@@ -24,7 +24,7 @@ async function loadTripWeather(key){
  finally{clearTimeout(timeout)}
 }
 function itineraryPrintableHtml(){
- const b=plannedBudget(),title=yuyuanPlanMode==='backup'?'予備：1/1豫園入園':'通常：12/30豫園入園';
+ const b=plannedBudget(),title='1/1豫園入園・一大関連90分・無錫短縮';
  const sections=days.map((d,i)=>'<section><h2>'+esc(d.date)+'｜'+esc(yuyuanDayName(i))+'</h2><table><tr><th>時間</th><th>場所・予定</th><th>詳細</th></tr>'+yuyuanEvents(i).map(e=>'<tr><td>'+esc(e[0])+'</td><td>'+esc(e[1])+'</td><td>'+esc(e[2]||'')+'</td></tr>').join('')+'</table></section>').join('');
  return '<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>上海旅手帖｜旅程</title><style>body{font-family:sans-serif;line-height:1.5;padding:20px;color:#222}h1{color:#973f3c}h2{font-size:18px;margin-top:24px;border-bottom:2px solid #a85d46}table{width:100%;border-collapse:collapse;font-size:11px}td,th{border:1px solid #ddd;padding:7px;vertical-align:top}td:first-child{white-space:nowrap}th{background:#eee}section{break-inside:avoid-page}button{padding:12px}@media print{button{display:none}body{padding:0}@page{size:A4;margin:12mm}}</style></head><body><button onclick="window.print()">印刷／PDFとして保存</button><h1>上海旅手帖・2026/12/30〜2027/1/2</h1><p>'+title+'　｜　宿泊：'+esc(hotel.zh)+'（'+esc(hotel.address)+'）</p><p>航空券・ホテルを除く予算：1人 '+b.low+'〜'+b.high+'元／2人 '+(b.low*2)+'〜'+(b.high*2)+'元</p>'+sections+'<p>※記載時刻は計画。営業・予約・交通は直前確認。個人の支出履歴や予約番号は出力しません。</p></body></html>';
 }
