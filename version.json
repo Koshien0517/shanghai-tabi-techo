@@ -1,5 +1,5 @@
 {
-  "version": "2.14.4",
+  "version": "2.14.5",
   "releasedAt": "2026-12-16",
   "features": [
     "update-check",
@@ -142,6 +142,7 @@
     "jp-chain-amap-brand-search",
     "jp-chain-panel-collapsed-by-default",
     "separate-chinese-place-name-address-copy",
-    "itinerary-and-food-destination-addresses"
+    "itinerary-and-food-destination-addresses",
+    "all-food-chain-reference-branch-addresses-and-sources"
   ]
 }
