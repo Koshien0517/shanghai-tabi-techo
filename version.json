@@ -1,5 +1,5 @@
 {
-  "version": "2.14.1",
+  "version": "2.14.2",
   "releasedAt": "2026-12-16",
   "features": [
     "update-check",
@@ -134,6 +134,11 @@
     "shanghai-japanese-chain-branch-directory",
     "area-map-pins-category-search",
     "amap-branch-navigation",
-    "offline-chain-list"
+    "offline-chain-list",
+    "expanded-japan-origin-restaurant-directory",
+    "jp-chain-brand-and-category-filters",
+    "jp-chain-central-zoom",
+    "jp-chain-verified-store-pins",
+    "jp-chain-amap-brand-search"
   ]
 }
