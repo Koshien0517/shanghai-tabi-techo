@@ -1378,7 +1378,7 @@ function knowledgePanel(){return arrivalCardPanel()+panel('<h2>📚 中国・上
 const navItems=[['home','🏮','ホーム'],['schedule','🧭','日程'],['food','🥟','グルメ'],['more','🪭','お土産'],['packing','🧳','持ち物'],['budget','🧧','予算'],['expenses','🧾','支出'],['bookings','🎫','予約'],['phrase','🀄','中国語'],['knowledge','🇨🇳','中国豆知識'],['safety','🆘','緊急'],['tools','🧰','便利'],['manage','⚙️','管理']];let page='home',day=0,budgetMode='maglev';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function get(k){try{return JSON.parse(localStorage.getItem('shanghai-free-'+k)||'{}')}catch{return {}}}function set(k,o){localStorage.setItem('shanghai-free-'+k,JSON.stringify(o))}
-const APP_VERSION='2.14.2';const APP_RELEASE='2026-12-16';
+const APP_VERSION='2.14.3';const APP_RELEASE='2026-12-16';
 
 /* Fixed itinerary from 2026-12-15. Legacy selection is no longer used. */
 let yuyuanPlanMode='jan1';
@@ -2141,7 +2141,7 @@ function compactEnhance(){
    const heading=head.textContent.trim();
    const keep=(page==='home'&&i<=1)||(page==='schedule'&&heading==='日別スケジュール')||
       (page==='budget'&&i===0)||(page==='phrase'&&i===0)||
-      ((page==='food'||page==='more'||page==='knowledge')&&i===0)||(page==='food'&&heading.includes('上海の日本発祥飲食チェーン'))||
+      ((page==='food'||page==='more'||page==='knowledge')&&i===0)||
       (page==='expenses'&&(i===0||heading==='⚡ かんたん支出入力'))||
       (page==='packing'&&i===0)||(page==='bookings'&&i===0);
    if(keep)return;
