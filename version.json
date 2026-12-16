@@ -1,5 +1,5 @@
 {
-  "version": "2.14.2",
+  "version": "2.14.3",
   "releasedAt": "2026-12-16",
   "features": [
     "update-check",
@@ -139,6 +139,7 @@
     "jp-chain-brand-and-category-filters",
     "jp-chain-central-zoom",
     "jp-chain-verified-store-pins",
-    "jp-chain-amap-brand-search"
+    "jp-chain-amap-brand-search",
+    "jp-chain-panel-collapsed-by-default"
   ]
 }
