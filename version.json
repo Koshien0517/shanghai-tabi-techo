@@ -1,6 +1,6 @@
 {
-  "version": "2.14.0",
-  "releasedAt": "2026-12-15",
+  "version": "2.14.1",
+  "releasedAt": "2026-12-16",
   "features": [
     "update-check",
     "today-and-next",
@@ -130,6 +130,10 @@
     "recommended-modes-per-leg",
     "daily-budget-linked-to-itinerary",
     "admissions-itemized-280-yuan",
-    "dec30-mapo-tofu-dec31-dumplings"
+    "dec30-mapo-tofu-dec31-dumplings",
+    "shanghai-japanese-chain-branch-directory",
+    "area-map-pins-category-search",
+    "amap-branch-navigation",
+    "offline-chain-list"
   ]
 }
