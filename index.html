@@ -929,7 +929,7 @@ body.page-home #content>section.panel:first-of-type .card>.time{font-weight:800;
 <div class="hero-bottom"><span class="hero-cn">上海 · 旅行手账</span><span class="hero-seal" aria-label="旅の印章">沪</span></div>
 </header><main id="content"></main></div><div class="update-float"><p id="updateNowStatus" class="update-status" role="status" aria-live="polite"></p><button type="button" id="updateNow" class="update-now" aria-label="更新">更新</button></div><nav class="bottom" id="nav"></nav><script>
 const categories=[['渡航・貴重品',['パスポート','航空券・eチケット','ホテル予約情報','海外旅行保険情報','クレジットカード','日本円の現金','パスポートのコピー・画像']],['スマホ・電子機器',['モバイルバッテリー','中国で使えるeSIM・SIM','Alipay（支付宝）','WeChat（微信）','地図アプリ','高徳地図（Amap／高德地图）のインストール・動作確認','百度地図（百度地图）のインストール・動作確認','Appleマップ（iPhone利用者・任意）','USB充電器']],['衣類・防寒',['下着','靴下','トップス・着替え','ズボン・ボトムス','パジャマ・部屋着','冬用コート・ダウン','歩きやすい靴']],['洗面・衛生・薬',['歯ブラシ・歯磨き粉','洗顔料','化粧水・保湿クリーム','シャンプー・コンディショナー','整髪料・ヘアブラシ','リップクリーム','ハンカチ・タオル','ポケットティッシュ','ウェットティッシュ','マスク','常備薬','胃腸薬','絆創膏']],['観光・街歩き',['折りたたみ傘','観光施設チケット・予約情報']]];
-const days=[{"date":"12/30（水）","name":"旧租界・張園・書城・北外灘","events":[["12:05","上海浦東空港に到着","入国審査・荷物受け取り"],["13:30–14:50頃","浦東空港 → ホテル（リニア＋地下鉄・確定ルート）","空港でリニア乗場へ徒歩・待機約10〜20分→リニアで龍陽路まで約8分（50元／人、当日航空券割引適用時40元）→徒歩・乗換約10〜15分→地下鉄2号線で南京東路→10号線で豫園（約30〜40分・約5〜7元／人）→ホテル徒歩約3〜6分。乗換・待機込み計約55〜80分、標準予算57元／人。ホテルチェックインは14:00以降。","上海外滩豫园地铁站亚朵酒店"],["14:50–15:20","ホテル → 武康路","おすすめ：地下鉄10号線 豫園→交通大学＋徒歩。約4〜6元／人。","武康大楼 上海"],["15:20–16:15","武康大楼・武康路・旧租界","徒歩散策。","武康大楼 上海"],["16:15–16:45","武康路 → 南京西路","おすすめ：地下鉄10号線→陕西南路、12号線→南京西路＋徒歩。約4〜6元／人。","星巴克臻选上海烘焙工坊"],["16:45–17:30","スターバックス リザーブ ロースタリー","上海限定品・カフェ。","星巴克臻选上海烘焙工坊"],["17:30–18:00","張園散策","徒歩で張園へ。","张园 上海"],["18:00–19:00","呉江路で夕食（麻婆豆腐など）","徒歩。辛くない別料理も注文。揚州炒飯は1/1夕食でも可。","吴江路 上海"],["19:00–19:30","呉江路 → 上海書城","おすすめ：地下鉄2号線 南京西路→人民広場＋徒歩。約3〜4元／人。","上海书城 福州路465号"],["19:30–20:30","上海書城","書籍・中国語教材。閉店時刻は直前確認。","上海书城 福州路465号"],["20:30–21:00","上海書城 → 北外灘","おすすめ：徒歩で南京東路駅→10号線 天潼路→12号線 国際客運中心＋徒歩。約3〜5元／人。","北外滩 上海"],["21:00–21:30","北外灘の夜景","徒歩散策。","北外滩 上海"],["21:30–22:15","北外灘 → 外白渡橋 → 外灘 → ホテル","おすすめ：徒歩（約35〜45分）。疲れた場合はタクシー。","上海外滩豫园地铁站亚朵酒店"]]},{"date":"12/31（木）","name":"無錫5時間30分・外灘年越し","events":[["08:00–09:00","朝食・出発準備","ホテル周辺は徒歩。","上海外滩豫园地铁站亚朵酒店"],["09:00–09:30","ホテル → 上海駅","おすすめ：タクシー20〜35分／1台30〜60元。上海虹橋ではない。","上海火车站 上海"],["09:30–10:05","上海駅で保安検査・乗車準備","パスポート原本。年末は早めに出発。","上海火车站 上海"],["10:05–10:47","上海駅 → 無錫駅（G7088・一等座仮候補）","高速鉄道。12/16参考、12/31の運行・空席・運賃未確定。","无锡站 无锡"],["10:47–11:10","無錫駅 → 恵山古鎮","おすすめ：タクシー15〜25分、20〜40元／台。","惠山古镇 无锡"],["11:10–12:30","恵山古鎮・寄暢園・天下第二泉","徒歩。主要有料エリア共通券70元／人目安。","惠山古镇 无锡"],["12:30–13:05","昼食（無錫小籠包）","徒歩。忆秦园小笼包が候補。","忆秦园小笼包 惠山古镇 长寿里17号 无锡"],["13:05–13:25","恵山古鎮 → 恒隆広場","おすすめ：タクシー15〜25分、20〜40元／台。","无锡恒隆广场 人民中路139号 无锡"],["13:25–14:05","恒隆広場・三陽広場","徒歩で商業施設・中山路散策。","三阳广场 中山路 无锡"],["14:05–14:25","三陽広場 → 南長街","おすすめ：タクシー10〜20分、15〜35元／台。","南长街 无锡"],["14:25–15:25","南長街・清名橋","徒歩で運河沿い散策。遅れたら短縮。","清名桥 无锡"],["15:25–15:45","清名橋 → 無錫駅","おすすめ：タクシー15〜25分、25〜45元／台。","无锡站 无锡"],["15:45–16:17","無錫駅で保安検査・乗車準備","32分確保。混雑時は南長街を早めに切り上げ。","无锡站 无锡"],["16:17–17:04","無錫駅 → 上海駅（G7279・一等座仮候補）","高速鉄道。公開参考時刻、12/31の運行・空席・運賃未確定。","上海火车站 上海"],["17:04–17:40","上海駅 → ホテル","おすすめ：タクシー30〜60元／台。","上海外滩豫园地铁站亚朵酒店"],["17:40–19:00","ホテルで休憩","年越し前に休息。","上海外滩豫园地铁站亚朵酒店"],["19:00–20:00","上海で餃子の夕食","ホテル近くへ徒歩。豚肉白菜水餃子・焼き餃子など。","豫园 上海"],["20:00–21:30","自由時間・休憩","徒歩でホテル周辺。","上海外滩豫园地铁站亚朵酒店"],["21:30–23:00","南京東路・外灘散策","おすすめ：徒歩。交通規制・人流誘導に従う。","南京东路 外滩 上海"],["23:00–00:15","外灘で年越し","公式イベント・花火未確認。","外滩 上海"],["00:15–00:30頃","外灘 → ホテル","おすすめ：徒歩。規制時は迂回し帰着が遅れる場合あり。","上海外滩豫园地铁站亚朵酒店"]]},{"date":"1/1（金）","name":"豫園・共産党関連90分・上海タワー","events":[["09:00–10:00","起床・朝食","ホテル周辺へ徒歩。","上海外滩豫园地铁站亚朵酒店"],["10:00–10:15","ホテル → 豫園","おすすめ：徒歩。","豫园 福佑路168号 上海"],["10:15–11:30","豫園庭園（有料）","冬季大人30元／人。通常16:00最終入園、元旦営業は要確認。","豫园园林 福佑路168号 上海"],["11:30–12:15","豫園商城・九曲橋・屋台散策","徒歩。","豫园商城 上海"],["12:15–13:00","昼食（小籠包・点心）","徒歩。","豫园商城 上海"],["13:00–13:30","豫園 → 新天地","おすすめ：地下鉄10号線 豫園→一大会址・新天地＋徒歩、約3元／人。","中共一大纪念馆 上海"],["13:30–14:30","中共一大記念館","60分・通常無料。元旦開館・入場条件は直前確認。","中共一大纪念馆 上海"],["14:30–14:50","中共一大会址","徒歩で移動、20分枠。通常無料。","中共一大会址 兴业路76号 上海"],["14:50–15:00","一大文創ショップ","徒歩、10分。3施設計90分（入場待ちは別途）。","一大文创 上海"],["15:00–15:45","新天地・思南公館方面散策","徒歩。混雑時は新天地を優先。","新天地 上海"],["15:45–16:30","新天地 → 陸家嘴","おすすめ：徒歩で一大会址・黄陂南路駅→地下鉄14号線 陸家嘴＋徒歩。約3元／人。","陆家嘴 上海"],["16:30–17:30","陸家嘴・商業施設・カフェ","徒歩。","陆家嘴 上海"],["17:30–18:30","夕食（揚州炒飯など）","徒歩。前日と重複しないよう調整。","陆家嘴 上海"],["18:30–20:00","上海タワー118階展望台","徒歩。通常成人180元／人、実名制・時間枠入場。","上海中心大厦 上海"],["20:00–20:30","陸家嘴の夜景","徒歩。","陆家嘴 上海"],["20:30–21:00","陸家嘴 → ホテル","おすすめ：地下鉄14号線 陸家嘴→豫園＋徒歩、約3元／人。","上海外滩豫园地铁站亚朵酒店"]]},{"date":"1/2（土）","name":"帰国","events":[["07:20–08:15","上海らしい朝食（ホテル至近）","第1候補：小杨生煎（外滩NEO店・人民路399号、ホテル向かい約2〜5分徒歩）、生煎包＋スープで約20〜40元／人。営業時間未確認のため開店していなければ人民路463〜465号の永和豆浆大王（豆浆・油条・粢饭団、約15〜30元／人）を確認。南翔馒头店（豫园老街85〜87号、徒歩約10〜15分、小籠包約30〜60元／人）は時間に余裕がある場合の候補。元日の翌日・1/2の営業時刻は要確認。","小杨生煎 上海外滩NEO店 人民路399号 上海"],["08:15–08:45","ホテルへ戻り荷造り・チェックアウト","朝食店から徒歩でホテルへ戻り、荷物・パスポートを確認。"],["09:00–10:15","タクシーで上海浦東空港へ","09:00ホテル発・タクシー直行45〜75分・概算160〜250元／台（2人なら1人80〜125元）。空港到着09:45〜10:15を想定。","上海浦东国际机场"],["13:25","JL894 上海浦東を出発"],["16:45","関西国際空港に到着","日本時間"]]}];
+const days=[{"date":"12/30（水）","name":"旧租界・張園・書城・北外灘","events":[["12:05","上海浦東空港に到着","入国審査・荷物受け取り"],["13:30–14:50頃","浦東空港 → ホテル（リニア＋地下鉄・確定ルート）","空港でリニア乗場へ徒歩・待機約10〜20分→リニアで龍陽路まで約8分（50元／人、当日航空券割引適用時40元）→徒歩・乗換約10〜15分→地下鉄2号線で南京東路→10号線で豫園（約30〜40分・約5〜7元／人）→ホテル徒歩約3〜6分。乗換・待機込み計約55〜80分、標準予算57元／人。ホテルチェックインは14:00以降。","上海外滩豫园地铁站亚朵酒店"],["14:50–15:20","ホテル → 武康路","おすすめ：地下鉄10号線 豫園→交通大学＋徒歩。約4〜6元／人。","武康大楼 上海"],["15:20–16:15","武康大楼・武康路・旧租界","徒歩散策。","武康大楼 上海"],["16:15–16:45","武康路 → 南京西路","おすすめ：地下鉄10号線→陕西南路、12号線→南京西路＋徒歩。約4〜6元／人。","星巴克臻选上海烘焙工坊"],["16:45–17:30","スターバックス リザーブ ロースタリー","上海限定品・カフェ。","星巴克臻选上海烘焙工坊"],["17:30–18:00","張園散策","徒歩で張園へ。","张园 上海"],["18:00–19:00","呉江路で夕食（麻婆豆腐など）","徒歩。辛くない別料理も注文。揚州炒飯は1/1夕食でも可。","吴江路 上海"],["19:00–19:30","呉江路 → 上海書城","おすすめ：地下鉄2号線 南京西路→人民広場＋徒歩。約3〜4元／人。","上海书城 福州路465号"],["19:30–20:30","上海書城","書籍・中国語教材。閉店時刻は直前確認。","上海书城 福州路465号"],["20:30–21:00","上海書城 → 北外灘","おすすめ：徒歩で南京東路駅→10号線 天潼路→12号線 国際客運中心＋徒歩。約3〜5元／人。","北外滩 上海"],["21:00–21:30","北外灘の夜景","徒歩散策。","北外滩 上海"],["21:30–22:15","北外灘 → 外白渡橋 → 外灘 → ホテル","おすすめ：徒歩（約35〜45分）。疲れた場合はタクシー。","上海外滩豫园地铁站亚朵酒店"]]},{"date":"12/31（木）","name":"無錫6時間32分・外灘年越し","events":[["08:00–08:40","朝食・出発準備","ホテル周辺で朝食・出発準備。パスポート原本を忘れずに。","上海外滩豫园地铁站亚朵酒店"],["08:40–09:20","ホテル → 上海駅","おすすめ：タクシー20〜35分／1台30〜60元。上海虹橋ではない。09:20までの駅到着を目標。","上海火车站 上海"],["09:20–10:05","上海駅で保安検査・乗車準備","パスポート原本。待合室6（候车室6）の改札を現地で再確認。発車45分前到着を目安。","上海火车站 上海"],["10:05–10:47","上海駅 → 無錫駅（T7088・二等座）","発券済み。4号車・13A／13B。42分。2人3,332円（1人1,666円）。","无锡站 无锡"],["10:47–11:15","無錫駅 → 恵山古鎮","おすすめ：タクシー15〜25分、20〜40元／台。","惠山古镇 无锡"],["11:15–12:45","恵山古鎮・寄暢園・天下第二泉","徒歩。主要有料エリア共通券70元／人目安。古鎮・寄暢園・天下第二泉をゆっくり見学。","惠山古镇 无锡"],["12:45–13:25","昼食（無錫小籠包）","徒歩。忆秦园小笼包が候補。","忆秦园小笼包 惠山古镇 长寿里17号 无锡"],["13:25–13:50","恵山古鎮 → 恒隆広場","おすすめ：タクシー15〜25分、20〜40元／台。","无锡恒隆广场 人民中路139号 无锡"],["13:50–14:35","恒隆広場・三陽広場","徒歩で商業施設・中山路散策。","三阳广场 中山路 无锡"],["14:35–14:55","三陽広場 → 南長街","おすすめ：タクシー10〜20分、15〜35元／台。","南长街 无锡"],["14:55–16:00","南長街・清名橋","徒歩で運河沿い散策。遅れたら短縮し、16:00には駅へ出発。","清名桥 无锡"],["16:00–16:30","清名橋 → 無錫駅","おすすめ：タクシー15〜25分、25〜45元／台。混雑を見込んで16:30までに駅到着。","无锡站 无锡"],["16:30–17:19","無錫駅で保安検査・乗車準備","49分確保。南・北広場入口、改札6Aの当日案内を確認。パスポート原本で乗車準備。","无锡站 无锡"],["17:19–18:18","無錫駅 → 上海駅（T7063・二等座）","発券済み。6号車・012A／012B。59分。2人3,868円（1人1,934円）。","上海火车站 上海"],["18:18–19:10","上海駅 → ホテル","おすすめ：タクシー30〜60元／台。年末夕方の渋滞を見込んだ余裕枠。規制時は許可された場所で降車し徒歩。","上海外滩豫园地铁站亚朵酒店"],["19:10–19:40","ホテルで休憩","ホテルで休憩。帰着が遅い場合は夕食と自由時間を優先して調整。","上海外滩豫园地铁站亚朵酒店"],["19:40–20:40","上海で餃子の夕食","ホテル近くへ徒歩。豚肉白菜水餃子・焼き餃子など。","豫园 上海"],["20:40–21:30","自由時間・休憩","徒歩でホテル周辺。","上海外滩豫园地铁站亚朵酒店"],["21:30–23:00","南京東路・外灘散策","おすすめ：徒歩。交通規制・人流誘導に従う。","南京东路 外滩 上海"],["23:00–00:15","外灘で年越し","公式イベント・花火未確認。","外滩 上海"],["00:15–00:30頃","外灘 → ホテル","おすすめ：徒歩。規制時は迂回し帰着が遅れる場合あり。","上海外滩豫园地铁站亚朵酒店"]]},{"date":"1/1（金）","name":"豫園・共産党関連90分・上海タワー","events":[["09:00–10:00","起床・朝食","ホテル周辺へ徒歩。","上海外滩豫园地铁站亚朵酒店"],["10:00–10:15","ホテル → 豫園","おすすめ：徒歩。","豫园 福佑路168号 上海"],["10:15–11:30","豫園庭園（有料）","冬季大人30元／人。通常16:00最終入園、元旦営業は要確認。","豫园园林 福佑路168号 上海"],["11:30–12:15","豫園商城・九曲橋・屋台散策","徒歩。","豫园商城 上海"],["12:15–13:00","昼食（小籠包・点心）","徒歩。","豫园商城 上海"],["13:00–13:30","豫園 → 新天地","おすすめ：地下鉄10号線 豫園→一大会址・新天地＋徒歩、約3元／人。","中共一大纪念馆 上海"],["13:30–14:30","中共一大記念館","60分・通常無料。元旦開館・入場条件は直前確認。","中共一大纪念馆 上海"],["14:30–14:50","中共一大会址","徒歩で移動、20分枠。通常無料。","中共一大会址 兴业路76号 上海"],["14:50–15:00","一大文創ショップ","徒歩、10分。3施設計90分（入場待ちは別途）。","一大文创 上海"],["15:00–15:45","新天地・思南公館方面散策","徒歩。混雑時は新天地を優先。","新天地 上海"],["15:45–16:30","新天地 → 陸家嘴","おすすめ：徒歩で一大会址・黄陂南路駅→地下鉄14号線 陸家嘴＋徒歩。約3元／人。","陆家嘴 上海"],["16:30–17:30","陸家嘴・商業施設・カフェ","徒歩。","陆家嘴 上海"],["17:30–18:30","夕食（揚州炒飯など）","徒歩。前日と重複しないよう調整。","陆家嘴 上海"],["18:30–20:00","上海タワー118階展望台","徒歩。通常成人180元／人、実名制・時間枠入場。","上海中心大厦 上海"],["20:00–20:30","陸家嘴の夜景","徒歩。","陆家嘴 上海"],["20:30–21:00","陸家嘴 → ホテル","おすすめ：地下鉄14号線 陸家嘴→豫園＋徒歩、約3元／人。","上海外滩豫园地铁站亚朵酒店"]]},{"date":"1/2（土）","name":"帰国","events":[["07:20–08:15","上海らしい朝食（ホテル至近）","第1候補：小杨生煎（外滩NEO店・人民路399号、ホテル向かい約2〜5分徒歩）、生煎包＋スープで約20〜40元／人。営業時間未確認のため開店していなければ人民路463〜465号の永和豆浆大王（豆浆・油条・粢饭団、約15〜30元／人）を確認。南翔馒头店（豫园老街85〜87号、徒歩約10〜15分、小籠包約30〜60元／人）は時間に余裕がある場合の候補。元日の翌日・1/2の営業時刻は要確認。","小杨生煎 上海外滩NEO店 人民路399号 上海"],["08:15–08:45","ホテルへ戻り荷造り・チェックアウト","朝食店から徒歩でホテルへ戻り、荷物・パスポートを確認。"],["09:00–10:15","タクシーで上海浦東空港へ","09:00ホテル発・タクシー直行45〜75分・概算160〜250元／台（2人なら1人80〜125元）。空港到着09:45〜10:15を想定。","上海浦东国际机场"],["13:25","JL894 上海浦東を出発"],["16:45","関西国際空港に到着","日本時間"]]}];
 const foods=['餃子（Jiǎozi）','麻婆豆腐（Mápó Dòfu）','小籠包（Xiǎolóngbāo）','生煎包（Shēngjiānbāo）','湯圓（Tāngyuán）','糖葫芦（Tánghúlu）','紅焼肉（Hóngshāo Ròu）','糖醋小排（Tángcù Xiǎopái）','葱油拌麺（Cōngyóu Bànmiàn）','鮮肉餛飩（Xiānròu Húntun）','羊肉串（Yángròu Chuàn）','奶茶（Nǎichá）'];
 const gifts=['大白兔奶糖','梨膏糖','蝴蝶酥','上海の歴史・写真集','一大文創グッズ','上海限定スターバックスのマグ・タンブラー','張園・M50の雑貨','中国茶'];
 
@@ -1135,7 +1135,7 @@ const DAILY_PLAN=[
 {date:'1/2',food:40,snack:10,city:0,airport:100,admission:0,gifts:0,reserve:20}];
 const planSum=k=>DAILY_PLAN.reduce((a,r)=>a+r[k],0);
 const budget=[['食事（全日程）',planSum('food')],['食べ歩き・飲み物',planSum('snack')],['上海市内交通（無錫駅アクセスを除く）',planSum('city')],['12/30 リニア＋地下鉄',DAILY_PLAN[0].airport],['1/2 浦東空港タクシー（2人で折半）',DAILY_PLAN[3].airport],['観光施設・庭園',planSum('admission')],['お土産・買い物',planSum('gifts')],['予備費',planSum('reserve')]];
-function dailyBudgetPanel(){const b=plannedBudget(),rate=exchangeRate*(yenMode==='card'?1.03:1);const yen=v=>fmt(Math.round(v*rate));const rows=DAILY_PLAN.map((r,i)=>{const base=r.food+r.snack+r.city+r.airport+r.admission+r.gifts+r.reserve;const local=i===1?[b.station[0]+b.taxi[0],b.station[1]+b.taxi[1]]:[0,0];const lo=base+local[0],hi=base+local[1];const range=(a,z)=>a===z?fmt(a):fmt(a)+'〜'+fmt(z);return '<tr><td>'+r.date+'</td><td>'+fmt(r.food+r.snack)+'</td><td>'+range(r.city+r.airport+local[0],r.city+r.airport+local[1])+'</td><td>'+r.admission+'</td><td>'+r.gifts+'</td><td>'+r.reserve+'</td><td>'+range(lo,hi)+'</td><td>'+range(lo*2,hi*2)+'</td></tr>'}).join('');const low=b.low-b.rail[0],high=b.high-b.rail[1];return panel('<h2>📅 日別予算（高鉄を除く）</h2><p class="muted">単位：元。食事・交通・入場・買い物・予備費は1人分。交通はタクシー2人折半。12/31のみ市内交通が範囲。</p><table class="money-table"><thead><tr><th>日</th><th>飲食</th><th>交通</th><th>入場</th><th>買い物</th><th>予備</th><th>1人合計</th><th>2人合計</th></tr></thead><tbody>'+rows+'<tr><th colspan="6">高鉄を除く合計</th><th>'+fmt(low)+'〜'+fmt(high)+'</th><th>'+fmt(low*2)+'〜'+fmt(high*2)+'</th></tr></tbody></table><p>基準24円換算：1人 '+fmt(Math.round(low*24))+'〜'+fmt(Math.round(high*24))+'円／2人 '+fmt(Math.round(low*48))+'〜'+fmt(Math.round(high*48))+'円。</p><p class="tiny-hint">高鉄一等座は別枠 '+b.rail[0]+'〜'+b.rail[1]+'元／人。観光入場は12/31恵山古鎮70元、1/1豫園30元・上海タワー180元・一大関連無料の計280元／人。市内交通25元＋15元は余裕込み。料金は概算。<a href="https://www.shmetro.com/" target="_blank" rel="noopener noreferrer">上海地下鉄</a> ／ <a href="https://www.shzxds.com/" target="_blank" rel="noopener noreferrer">上海タワー</a> ／ <a href="https://www.yugarden.com.cn/page/ArticleView/message.html" target="_blank" rel="noopener noreferrer">豫園</a></p>')}
+function dailyBudgetPanel(){const b=plannedBudget(),rate=exchangeRate*(yenMode==='card'?1.03:1);const yen=v=>fmt(Math.round(v*rate));const rows=DAILY_PLAN.map((r,i)=>{const base=r.food+r.snack+r.city+r.airport+r.admission+r.gifts+r.reserve;const local=i===1?[b.station[0]+b.taxi[0],b.station[1]+b.taxi[1]]:[0,0];const lo=base+local[0],hi=base+local[1];const range=(a,z)=>a===z?fmt(a):fmt(a)+'〜'+fmt(z);return '<tr><td>'+r.date+'</td><td>'+fmt(r.food+r.snack)+'</td><td>'+range(r.city+r.airport+local[0],r.city+r.airport+local[1])+'</td><td>'+r.admission+'</td><td>'+r.gifts+'</td><td>'+r.reserve+'</td><td>'+range(lo,hi)+'</td><td>'+range(lo*2,hi*2)+'</td></tr>'}).join('');const low=b.low,high=b.high;return panel('<h2>📅 日別予算（高鉄を除く）</h2><p class="muted">単位：元。食事・交通・入場・買い物・予備費は1人分。交通はタクシー2人折半。12/31のみ市内交通が範囲。</p><table class="money-table"><thead><tr><th>日</th><th>飲食</th><th>交通</th><th>入場</th><th>買い物</th><th>予備</th><th>1人合計</th><th>2人合計</th></tr></thead><tbody>'+rows+'<tr><th colspan="6">高鉄を除く合計</th><th>'+fmt(low)+'〜'+fmt(high)+'</th><th>'+fmt(low*2)+'〜'+fmt(high*2)+'</th></tr></tbody></table><p>基準24円換算：1人 '+fmt(Math.round(low*24))+'〜'+fmt(Math.round(high*24))+'円／2人 '+fmt(Math.round(low*48))+'〜'+fmt(Math.round(high*48))+'円。</p><p class="tiny-hint">鉄道代は発券済み・別枠 '+fmt(b.fareYen)+'円／人（2人 '+fmt(b.fareYen*2)+'円）。観光入場は12/31恵山古鎮70元、1/1豫園30元・上海タワー180元・一大関連無料の計280元／人。市内交通25元＋15元は余裕込み。料金は概算。<a href="https://www.shmetro.com/" target="_blank" rel="noopener noreferrer">上海地下鉄</a> ／ <a href="https://www.shzxds.com/" target="_blank" rel="noopener noreferrer">上海タワー</a> ／ <a href="https://www.yugarden.com.cn/page/ArticleView/message.html" target="_blank" rel="noopener noreferrer">豫園</a></p>')}
 const exchangeRate=24;
 // Per-person planning estimates, not live quotes or bookable trains.
 const railCandidates=[
@@ -1143,7 +1143,7 @@ const railCandidates=[
 {id:'nanjing',title:'南京',pinyin:'Nánjīng',rail:[220,420],local:[30,70],desc:'老門東・夫子廟など。歴史と街歩きを中心に。'},
 {id:'yangzhou',title:'揚州',pinyin:'Yángzhōu',rail:[270,360],local:[40,100],desc:'東関街・庭園・淮揚料理など。'},
 {id:'shaoxing',title:'紹興＋安昌古鎮',pinyin:'Shàoxīng / Ānchāng Gǔzhèn',rail:[150,250],local:[50,100],desc:'水郷の古鎮を散策。駅から安昌方面の移動も必要。'},
-{id:'wuxi',title:'無錫',pinyin:'Wúxī',rail:[180,300],local:[40,80],desc:'採用コース：恵山古鎮・寄暢園・天下第二泉 → 恒隆広場・三陽広場 → 南長街・清名橋。高鉄は未予約。'}
+{id:'wuxi',title:'無錫',pinyin:'Wúxī',rail:[150,150],local:[40,80],desc:'採用コース：恵山古鎮・寄暢園・天下第二泉 → 恒隆広場・三陽広場 → 南長街・清名橋。鉄道は発券済み・往復3,600円／人（150元は24円換算参考値）。'}
 ];
 let railChoice='wuxi', yenMode='base';
 
@@ -1410,7 +1410,7 @@ function knowledgePanel(){return arrivalCardPanel()+panel('<h2>📚 中国・上
 const navItems=[['home','🏮','ホーム'],['schedule','🧭','日程'],['food','🥟','グルメ'],['more','🪭','お土産'],['packing','🧳','持ち物'],['budget','🧧','予算'],['expenses','🧾','支出'],['bookings','🎫','予約'],['phrase','🀄','中国語'],['knowledge','🇨🇳','中国豆知識'],['safety','🆘','緊急'],['tools','🧰','便利'],['manage','⚙️','管理']];let page='home',day=0,budgetMode='maglev';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function get(k){try{return JSON.parse(localStorage.getItem('shanghai-free-'+k)||'{}')}catch{return {}}}function set(k,o){localStorage.setItem('shanghai-free-'+k,JSON.stringify(o))}
-const APP_VERSION='2.14.5';const APP_RELEASE='2026-12-16';
+const APP_VERSION='2.14.6';const APP_RELEASE='2026-12-17';
 
 /* Fixed itinerary from 2026-12-15. Legacy selection is no longer used. */
 let yuyuanPlanMode='jan1';
@@ -1424,10 +1424,10 @@ function returnPanel(){return visitJapanPanel()+panel('<h2>🥟 1/2 上海の朝
 
 
 const WUXI_TAXI_LEGS=[
- {time:'10:47–11:10',from:'無錫駅',to:'恵山古鎮',zh:'惠山古镇',minutes:'15〜25分',low:20,high:40},
- {time:'13:05–13:25',from:'恵山古鎮',to:'恒隆広場',zh:'无锡恒隆广场',minutes:'15〜25分',low:20,high:40},
- {time:'14:05–14:25',from:'三陽広場',to:'南長街',zh:'南长街',minutes:'10〜20分',low:15,high:35},
- {time:'15:25–15:45',from:'清名橋',to:'無錫駅',zh:'无锡站',minutes:'15〜25分',low:25,high:45}
+ {time:'10:47–11:15',from:'無錫駅',to:'恵山古鎮',zh:'惠山古镇',minutes:'15〜25分',low:20,high:40},
+ {time:'13:25–13:50',from:'恵山古鎮',to:'恒隆広場',zh:'无锡恒隆广场',minutes:'15〜25分',low:20,high:40},
+ {time:'14:35–14:55',from:'三陽広場',to:'南長街',zh:'南长街',minutes:'10〜20分',low:15,high:35},
+ {time:'16:00–16:30',from:'清名橋',to:'無錫駅',zh:'无锡站',minutes:'15〜25分',low:25,high:45}
 ];
 const SHANGHAI_STATION_TAXI=[60,120]; // Two rides, one vehicle carrying two people
 function wuxiTaxiTotals(){return WUXI_TAXI_LEGS.reduce((s,l)=>[s[0]+l.low,s[1]+l.high],[0,0])}
@@ -1438,60 +1438,65 @@ function wuxiTravelPanel(){
  '<div class="data-grid"><div class="data-box"><small>市内タクシー4回・1台合計</small><b>'+cost[0]+'〜'+cost[1]+'元</b></div><div class="data-box"><small>1人当たり（2人折半）</small><b>'+(cost[0]/2)+'〜'+(cost[1]/2)+'元</b></div></div>'+
  items+'<p class="muted">徒歩区間：恵山古鎮内（庭園・昼食）、恒隆広場〜三陽広場、南長街〜清名橋。</p>'+
  '<div class="card"><strong>上海側：ホテル ⇄ 上海駅</strong><p>タクシー往復2回：合計'+SHANGHAI_STATION_TAXI[0]+'〜'+SHANGHAI_STATION_TAXI[1]+'元／台（1人'+(SHANGHAI_STATION_TAXI[0]/2)+'〜'+(SHANGHAI_STATION_TAXI[1]/2)+'元）。</p></div>'+
- '<p class="hint">高鉄を除く当日の移動費：1人'+(cost[0]/2+SHANGHAI_STATION_TAXI[0]/2)+'〜'+(cost[1]/2+SHANGHAI_STATION_TAXI[1]/2)+'元。高鉄一等座往復は別途180〜300元／人の未確定概算。</p>'+
+ '<p class="hint">鉄道を除く当日の移動費：1人'+(cost[0]/2+SHANGHAI_STATION_TAXI[0]/2)+'〜'+(cost[1]/2+SHANGHAI_STATION_TAXI[1]/2)+'元。鉄道往復は発券済み・別枠3,600円／人（2人7,200円）。</p>'+
  '<p class="tiny-hint">料金は1台分の計画用概算です。実際の運賃は渋滞・配車サービス・経路などで変動します。復路の駅到着を優先してください。</p>');
 }
 
 function budgetPanel(){
  const fmtY=n=>fmt(Math.round(n*exchangeRate));
  const standard=budget.reduce((a,r)=>a+r[1],0);
- const linked=plannedBudget(),rail=linked.rail,station=linked.station,wuxi=linked.taxi;
- const daily=[rail[0]+station[0]+wuxi[0],rail[1]+station[1]+wuxi[1]];
+ const linked=plannedBudget(),station=linked.station,wuxi=linked.taxi;
+ const daily=[station[0]+wuxi[0],station[1]+wuxi[1]];
  const low=linked.low,high=linked.high;
  const rate=yenMode==='card'?exchangeRate*1.03:exchangeRate;
  const money=n=>fmt(Math.round(n*rate))+'円';
  const baseTable='<table class="money-table"><thead><tr><th>費目（1人）</th><th>元</th><th>円（24円換算）</th></tr></thead><tbody>'+budget.map(([title,val])=>'<tr><td>'+esc(title)+'</td><td>'+fmt(val)+'</td><td>'+fmtY(val)+'</td></tr>').join('')+'<tr><th>基本現地予算</th><th>'+fmt(standard)+'</th><th>'+fmtY(standard)+'</th></tr></tbody></table>';
- const extraTable='<table class="money-table"><thead><tr><th>12/31 の追加費用（1人）</th><th>下限</th><th>上限</th></tr></thead><tbody><tr><td>上海⇄無錫 高鉄一等座希望・未予約</td><td>'+rail[0]+'元</td><td>'+rail[1]+'元</td></tr><tr><td>上海駅⇄ホテル（タクシー2回・2人折半）</td><td>'+station[0]+'元</td><td>'+station[1]+'元</td></tr><tr><td>無錫市内タクシー4区間（2人折半）</td><td>'+wuxi[0]+'元</td><td>'+wuxi[1]+'元</td></tr><tr><th>追加費用合計</th><th>'+daily[0]+'元</th><th>'+daily[1]+'元</th></tr></tbody></table>';
- return panel('<span class="tag">12/30 リニア＋地下鉄／12/31 無錫日帰り</span><h2 style="margin-top:12px">💴 旅行現地予算・再計算</h2><p class="hint">交通・食費の重複を避けて計算。12/31の高速鉄道は未予約なので運賃は概算幅で掲載します。料金はすべて計画用です。</p><div class="budget-total"><small>現地予算・1人／3泊4日（航空券・ホテル代を除く）</small><strong>'+fmt(low)+'〜'+fmt(high)+'元</strong><b>基準換算：約'+fmtY(low)+'〜'+fmtY(high)+'円</b><br><br><small>2人合計</small><strong>'+fmt(low*2)+'〜'+fmt(high*2)+'元</strong><b>約'+fmtY(low*2)+'〜'+fmtY(high*2)+'円</b></div>')+
+ const extraTable='<table class="money-table"><thead><tr><th>12/31 の追加費用（1人）</th><th>下限</th><th>上限</th></tr></thead><tbody><tr><td>上海駅⇄ホテル（タクシー2回・2人折半）</td><td>'+station[0]+'元</td><td>'+station[1]+'元</td></tr><tr><td>無錫市内タクシー4区間（2人折半）</td><td>'+wuxi[0]+'元</td><td>'+wuxi[1]+'元</td></tr><tr><th>追加費用合計</th><th>'+daily[0]+'元</th><th>'+daily[1]+'元</th></tr></tbody></table>';
+ return panel('<span class="tag">12/30 リニア＋地下鉄／12/31 無錫日帰り</span><h2 style="margin-top:12px">💴 旅行現地予算・再計算</h2><p class="hint">交通・食費の重複を避けて計算。12/31の鉄道代は発券済みの円建て別枠で、現地予算に含めません。その他の料金は計画用です。</p><div class="budget-total"><small>現地予算・1人／3泊4日（航空券・ホテル・鉄道代を除く）</small><strong>'+fmt(low)+'〜'+fmt(high)+'元</strong><b>基準換算：約'+fmtY(low)+'〜'+fmtY(high)+'円</b><br><br><small>2人合計</small><strong>'+fmt(low*2)+'〜'+fmt(high*2)+'元</strong><b>約'+fmtY(low*2)+'〜'+fmtY(high*2)+'円</b></div>')+
  panel('<h2>① 上海市内・飲食・買い物などの基本費用</h2>'+baseTable+'<p class="tiny-hint">食費600元は無錫の昼食・1/2朝食を含む全日程分。食べ歩き160元も無錫での軽食を含みます。観光施設280元は12/31恵山古鎮70元、1/1豫園30元・上海タワー180元。共産党関連は通常無料。重複加算しません。1/2帰国タクシーは1台200元を2人で折半した100元を標準値としています（実際は1台160〜250元想定）。</p>')+
- panel('<h2>② 12/31 無錫日帰りの別枠追加費用</h2>'+extraTable+'<p class="tiny-hint">上海タクシー往復2回は合計60〜120元／台、無錫市内タクシー4回は80〜160元／台。2人折半の金額を上表に反映。高鉄は未予約で180〜300元／人の仮置きです。昼食・軽食・土産・入場料は基本予算に含み二重計上しません。</p>')+
- panel('<h2>③ 12/30 リニア＋地下鉄の確定ルート</h2><div class="breakdown"><strong>通常57元／人（計画値）</strong>＝リニア50元＋地下鉄約5〜7元<br>当日の航空券提示で割引対象なら<strong>47元／人（計画値）</strong>（40元＋7元）。予算上は通常運賃の計画値57元を採用しています。</div>')+
- panel('<h2>④ 日本円換算と支払い</h2><div class="rate-grid"><div class="data-box"><small>計画用基準</small><b>1元＝24円</b></div><div class="data-box"><small>カード手数料3%仮定</small><b>1元＝24.72円</b></div></div><button class="pill-control" data-yen="base" aria-pressed="'+(yenMode==='base')+'">為替のみ（24円／元）</button><button class="pill-control" data-yen="card" aria-pressed="'+(yenMode==='card')+'">カード手数料3%を仮定（24.72円／元）</button><div class="budget-total secondary"><small>選択した換算での総予算・1人</small><strong data-yen-total="one">'+money(low)+'〜'+money(high)+'</strong><small>2人合計</small><strong data-yen-total="two">'+money(low*2)+'〜'+money(high*2)+'</strong></div><p class="tiny-hint">カード会社の手数料は仮定値で、Alipay／WeChat Pay側の取引手数料などは含まれていません。為替・利用先で変動します。</p>');
+ panel('<h2>② 12/31 無錫日帰りの別枠追加費用</h2>'+extraTable+'<p class="tiny-hint">上海タクシー往復2回は合計60〜120元／台、無錫市内タクシー4回は80〜160元／台。2人折半の金額を上表に反映。鉄道代は下の確定運賃に別途掲載します。昼食・軽食・土産・入場料は基本予算に含み二重計上しません。</p>')+
+ panel('<h2>③ 鉄道代・発券済み（現地予算とは別枠）</h2>'+railFareTable())+
+ panel('<h2>④ 12/30 リニア＋地下鉄の確定ルート</h2><div class="breakdown"><strong>通常57元／人（計画値）</strong>＝リニア50元＋地下鉄約5〜7元<br>当日の航空券提示で割引対象なら<strong>47元／人（計画値）</strong>（40元＋7元）。予算上は通常運賃の計画値57元を採用しています。</div>')+
+ panel('<h2>⑤ 日本円換算と支払い</h2><div class="rate-grid"><div class="data-box"><small>計画用基準</small><b>1元＝24円</b></div><div class="data-box"><small>カード手数料3%仮定</small><b>1元＝24.72円</b></div></div><button class="pill-control" data-yen="base" aria-pressed="'+(yenMode==='base')+'">為替のみ（24円／元）</button><button class="pill-control" data-yen="card" aria-pressed="'+(yenMode==='card')+'">カード手数料3%を仮定（24.72円／元）</button><div class="budget-total secondary"><small>選択した換算での現地予算・1人（鉄道代除く）</small><strong data-yen-total="one">'+money(low)+'〜'+money(high)+'</strong><small>2人合計</small><strong data-yen-total="two">'+money(low*2)+'〜'+money(high*2)+'</strong></div><p class="tiny-hint">発券済み鉄道代は円建てのため為替・手数料の切替の対象外です。カード会社の手数料は仮定値で、Alipay／WeChat Pay側の取引手数料などは含まれていません。為替・利用先で変動します。</p>');
 }
 
 // Public shared rail memo. Edit only after checking a user-provided ticket screenshot.
 // Never publish names, passport details, booking references, QR codes or payment identifiers.
 const sharedRailMemo={
  date:'2026-12-31',
- status:'未予約（往路G7088・復路G7279を仮候補として登録）',
- outbound:{train:'G7088（参考・未予約）',from:'上海駅（上海站）',to:'無錫駅（无锡站）',departure:'10:05（12/16参考）',arrival:'10:47（12/16参考）',seat:'一等座希望・未予約'},
- inbound:{train:'G7279（参考・未予約）',from:'無錫駅（无锡站）',to:'上海駅（上海站）',departure:'16:17（参考）',arrival:'17:04（参考）',seat:'一等座希望・未予約'},
- fare:'未確定（往復180〜300元／人の計画枠。変更後の運賃は未確認）',
- note:'G7279は公開時刻表の参考便。12/31（木）の運行・空席・運賃は未確定。予約後に更新します。'
+ status:'発券済み（往復・2人）',
+ outbound:{train:'T7088',from:'上海駅（上海站）',to:'無錫駅（无锡站）',departure:'10:05',arrival:'10:47',seat:'二等座・4号車 13A／13B',gate:'候车室6（待合室6）',fareYenTwo:3332},
+ inbound:{train:'T7063',from:'無錫駅（无锡站）',to:'上海駅（上海站）',departure:'17:19',arrival:'18:18',seat:'二等座・6号車 012A／012B',gate:'检票口南、北广场进站，6A（南・北広場入口／改札6A）',fareYenTwo:3868},
+ note:'発券画像（2026/12/17共有）に記載された内容。時刻は中国時間。改札・運行状況は当日再確認。'
 };
+function railTotalYen(){return sharedRailMemo.outbound.fareYenTwo+sharedRailMemo.inbound.fareYenTwo}
+function railFareTable(){
+ const lines=[['往路 '+sharedRailMemo.outbound.train,sharedRailMemo.outbound.fareYenTwo],['復路 '+sharedRailMemo.inbound.train,sharedRailMemo.inbound.fareYenTwo],['往復合計',railTotalYen()]];
+ return '<table class="money-table"><thead><tr><th>列車</th><th>1人</th><th>2人</th></tr></thead><tbody>'+lines.map(([label,amount])=>'<tr><td>'+esc(label)+'</td><td>'+fmt(amount/2)+'円</td><td>'+fmt(amount)+'円</td></tr>').join('')+'</tbody></table><p class="tiny-hint">予約画像の2人分の円建て支払総額を2で割って算出。現地予算には加算しません。</p>';
+}
 function wuxiDayGuidePanel(){
  const items=[
- ["① 恵山古鎮","惠山古镇","11:10〜11:35｜古い街並み・祠堂。"],
- ["② 寄暢園","寄畅园","11:35〜12:10｜古典庭園。"],
- ["③ 天下第二泉","天下第二泉","12:10〜12:30｜歴史的な泉。"],
- ["④ 昼食｜無錫小籠包","忆秦园小笼包 惠山古镇 长寿里17号","12:30〜13:05｜昼食。年末営業要確認。"],
- ["⑤ 恒隆広場","无锡恒隆广场 人民中路139号","13:25〜13:45｜高層ビル・商業施設。"],
- ["⑥ 三陽広場・中山路","三阳广场 中山路","13:45〜14:05｜繁華街。"],
- ["⑦ 南長街","南长街","14:25〜15:05｜古運河沿いの街歩き。"],
- ["⑧ 清名橋","清名桥","15:05〜15:25｜石橋・運河の写真撮影。"]
+ ["① 恵山古鎮","惠山古镇","11:15〜11:45｜古い街並み・祠堂。"],
+ ["② 寄暢園","寄畅园","11:45〜12:25｜古典庭園。"],
+ ["③ 天下第二泉","天下第二泉","12:25〜12:45｜歴史的な泉。"],
+ ["④ 昼食｜無錫小籠包","忆秦园小笼包 惠山古镇 长寿里17号","12:45〜13:25｜昼食。年末営業要確認。"],
+ ["⑤ 恒隆広場","无锡恒隆广场 人民中路139号","13:50〜14:15｜高層ビル・商業施設。"],
+ ["⑥ 三陽広場・中山路","三阳广场 中山路","14:15〜14:35｜繁華街。"],
+ ["⑦ 南長街","南长街","14:55〜15:35｜古運河沿いの街歩き。"],
+ ["⑧ 清名橋","清名桥","15:35〜16:00｜石橋・運河の写真撮影。"]
  ];
  return panel('<span class="tag">12/31 · B：古鎮＋近代都市＋運河</span><h2 style="margin-top:12px">🏮 無錫｜3エリア周遊</h2>'+
- '<p class="hint"><strong>高鉄未予約</strong>：参考便G7088（上海10:05→無錫10:47）／G7279（無錫16:17→上海17:04）で仮置き。12/31の運行・一等座料金・空席は未確認。</p>'+
+ '<p class="hint"><strong>鉄道発券済み（二等座）</strong>：T7088（上海10:05→無錫10:47）／T7063（無錫17:19→上海18:18）。無錫滞在6時間32分（移動・乗車準備込み）。16:30までに無錫駅へ。</p>'+
  '<div class="wuxi-route-note"><strong>観光順序</strong><div>無錫駅 → 恵山古鎮・寄暢園・天下第二泉 → 小籠包 → 恒隆広場・三陽広場 → 南長街・清名橋 → 無錫駅</div></div>'+
  items.map(([title,query,desc])=>'<div class="card wuxi-spot"><strong>'+esc(title)+'</strong><p>'+esc(desc)+'</p>'+cnLookup(query)+mapPickButton(query+' 无锡 江苏','目的地の地図')+'</div>').join('')+
  '<div class="hint"><strong>遅れた場合</strong>：三陽広場の買い物 → 古鎮の自由散策 → 南長街滞在の順に短縮。帰りの列車と駅の保安検査を優先。</div>'+
- '<p class="muted">参考費用（1人）：高鉄一等座往復180〜300元（計画上の仮置き、変更後の運賃は未確認）、上海駅送迎30〜60元、無錫市内タクシー40〜80元、景区券70元、昼食30〜70元、軽食・土産0〜50元（合計350〜630元の未確認概算）。景区券・食事・買い物は基本予算に含め二重計上しません。</p>'+
- '<a class="arrival-official" href="https://www.12306.cn/en/" target="_blank" rel="noopener noreferrer">🚄 12306公式｜列車と一等座を確認 ↗</a>')+wuxiTravelPanel();
+ '<p class="muted">参考費用（1人）：鉄道往復3,600円（発券済み・別枠）、上海駅送迎30〜60元、無錫市内タクシー40〜80元、景区券70元、昼食30〜70元、軽食・土産0〜50元（現地分合計170〜330元の概算）。景区券・食事・買い物は基本予算に含め二重計上しません。</p>'+
+ '<a class="arrival-official" href="https://www.12306.cn/en/" target="_blank" rel="noopener noreferrer">🚄 12306公式｜列車の運行情報を確認 ↗</a>')+wuxiTravelPanel();
 }
 function sharedRailPanel(){
  const row=(label,val)=>'<div class="card"><span class="time">'+esc(label)+'</span><strong>'+esc(val)+'</strong></div>';
- const trip=(title,v)=>'<h3>'+title+'</h3>'+row('列車番号',v.train)+row('乗降駅',v.from+' → '+v.to)+row('出発 → 到着',v.departure+' → '+v.arrival)+row('座席（必要に応じて共有）',v.seat);
- return panel('<h2>👥 12/31 高速鉄道・共有メモ</h2><p class="hint"><strong>共有状況：</strong>'+esc(sharedRailMemo.status)+'。これは全員共通の情報としてGitHub Pagesから配信します。予約完了後、送っていただいたスクリーンショットの内容に差し替えます。</p>'+trip('🚄 往路：上海→無錫',sharedRailMemo.outbound)+trip('🚄 復路：無錫→上海',sharedRailMemo.inbound)+row('往復運賃・1人',sharedRailMemo.fare)+'<p class="rail-note">'+esc(sharedRailMemo.note)+'</p><p class="tiny-hint">氏名・パスポート番号・予約番号・QRコードは公開しません。更新後はオンラインでPWAを開き直してください。</p>');
+ const trip=(title,v)=>'<h3>'+title+'</h3>'+row('列車番号',v.train)+row('乗降駅',v.from+' → '+v.to)+row('出発 → 到着',v.departure+' → '+v.arrival)+row('等級・車両・座席（氏名なし）',v.seat)+row('改札',v.gate)+row('運賃（1人／2人）',fmt(v.fareYenTwo/2)+'円 ／ '+fmt(v.fareYenTwo)+'円');
+ return panel('<h2>👥 12/31 高速鉄道・共有メモ</h2><p class="hint"><strong>共有状況：</strong>'+esc(sharedRailMemo.status)+'。これは全員共通の情報としてGitHub Pagesから配信します。12/17の発券画像に基づく確定情報です。</p>'+trip('🚄 往路：上海→無錫',sharedRailMemo.outbound)+trip('🚄 復路：無錫→上海',sharedRailMemo.inbound)+railFareTable()+'<p class="rail-note">'+esc(sharedRailMemo.note)+'</p><p class="tiny-hint">氏名・パスポート番号・予約番号・QRコードは公開しません。更新後はオンラインでPWAを開き直してください。</p>');
 }
 function railBookingPanel(){
  const saved=get('rail-booking');
@@ -1501,7 +1506,7 @@ function railBookingPanel(){
  const control=type==='select'?'<select name="status"><option value="未予約">未予約</option><option value="予約済み">予約済み</option><option value="変更・取消">変更・取消</option></select>':'<input name="'+id+'" type="'+type+'" '+(type==='number'?'min="0" step="0.01" ':'')+'value="'+esc(saved[id]||'')+'">';
  return head+'<label class="'+(['vendor','memo'].includes(id)?'wide':'')+'">'+label+control+'</label>';
  }).join('');
- return sharedRailPanel()+panel('<h2>📝 個人用・下書きメモ</h2><p class="hint">上の共有メモは、予約スクショをもとにGitHubで更新します。この下書きフォームの保存内容は、この端末だけに記録され、友人には自動共有されません。</p><p class="rail-note">必要なら「メモをコピー」で共有できます。氏名・パスポート番号・予約番号などの個人情報は入力しないでください。</p><form id="railForm" class="rail-form">'+form+'<div class="rail-actions wide"><button type="submit" class="ghost">💾 保存</button><button type="button" id="railCopy" class="ghost">📋 メモをコピー</button><button type="button" id="railClear" class="ghost">削除</button></div><p id="railSaveStatus" class="rail-note wide" role="status"></p></form>');
+ return sharedRailPanel()+panel('<h2>📝 個人用・下書きメモ</h2><p class="hint">上の発券済み共有メモが旅程・予算・カウントダウンの基準です。この下書きフォームは個人メモとして端末にのみ保存され、共有旅程を上書きしません。</p><p class="rail-note">必要なら「メモをコピー」で共有できます。氏名・パスポート番号・予約番号などの個人情報は入力しないでください。</p><form id="railForm" class="rail-form">'+form+'<div class="rail-actions wide"><button type="submit" class="ghost">💾 保存</button><button type="button" id="railCopy" class="ghost">📋 メモをコピー</button><button type="button" id="railClear" class="ghost">削除</button></div><p id="railSaveStatus" class="rail-note wide" role="status"></p></form>');
 }
 
 /* Device-local multi-trip manager; original Shanghai storage keys stay intact. */
@@ -1722,8 +1727,8 @@ function bookingsPanel(){
  const line=(title,detail,info)=>'<div class="booking-line"><strong>'+esc(title)+'</strong><p>'+esc(detail)+'</p><p class="muted">'+esc(info)+'</p></div>';
  const flight1=line('✈️ JL891　12/30 関空 → 上海浦東','10:15（日本）発 → 12:05（中国）着','旅程登録済み。ターミナルと運航状況は直前に確認');
  const flight2=line('✈️ JL894　1/2 上海浦東 → 関空','13:25（中国）発 → 16:45（日本）着','旅程登録済み。ターミナルと運航状況は直前に確認');
- const train=(name,v)=>line(name+'　'+sharedRailMemo.date,v.from+' → '+v.to+' ／ '+v.departure+' → '+v.arrival,sharedRailMemo.status+' ／ '+v.train);
- return panel('<h2>🎫 航空便・高鉄の予約情報</h2><p class="hint">予約状況の自動照会なし。高鉄は未予約。</p>'+
+ const train=(name,v)=>line(name+'　'+sharedRailMemo.date,v.from+' → '+v.to+' ／ '+v.departure+' → '+v.arrival,sharedRailMemo.status+' ／ '+v.train+' ／ '+v.seat+' ／ 改札：'+v.gate+' ／ '+fmt(v.fareYenTwo/2)+'円／人');
+ return panel('<h2>🎫 航空便・高鉄の予約情報</h2><p class="hint">予約状況の自動照会なし。12/31の往復鉄道は発券済み。</p>'+
  flight1+flight2+train('🚄 往路：上海 → 無錫',sharedRailMemo.outbound)+train('🚄 復路：無錫 → 上海',sharedRailMemo.inbound))+
  panel('<h2>✅ 予約確認チェック</h2>'+
  [['outFlight','往路航空便の予約情報'],['backFlight','復路航空便の予約情報'],['outRail','高鉄・往路の予約情報'],['backRail','高鉄・復路の予約情報'],['terminal','ターミナル／駅を確認'],['documents','予約資料を安全に準備']].map(([k,title])=>'<label class="checkrow"><input type="checkbox" data-booking-check="'+k+'" '+(flags[k]?'checked':'')+'><span>'+title+'</span></label>').join('')+
@@ -1758,17 +1763,13 @@ const confirmedFlights=[
  {id:'JL894',name:'✈️ JL894｜上海浦東 → 関空',iso:'2027-01-02T05:25:00Z',local:'1/2 13:25（中国時間）',type:'航空便・旅程に登録済み'}
 ];
 function countdownTargets(){
- const flights=confirmedFlights.slice(),draft=get('rail-booking');
- if(draft&&draft.status==='予約済み'&&validYmd(draft.date||'')&&draft.date===sharedRailMemo.date){
-  for(const [key,title] of [['out','🚄 往路・上海 → 無錫'],['back','🚄 復路・無錫 → 上海']]){
-   const val=draft[key+'Dep'],num=draft[key+'Num'];
-   if(/^([01]\d|2[0-3]):[0-5]\d$/.test(String(val||''))&&String(num||'').trim()){
-    flights.push({id:key+'Rail',name:title+'｜'+num,iso:draft.date+'T'+val+':00+08:00',local:draft.date+' '+val+'（中国時間）',type:'端末の予約済み下書き・発車時刻の再確認が必要'});
-   }
-  }
+ const flights=confirmedFlights.slice();
+ for(const [key,title,v] of [['out','🚄 往路・上海 → 無錫',sharedRailMemo.outbound],['back','🚄 復路・無錫 → 上海',sharedRailMemo.inbound]]){
+  flights.push({id:key+'Rail',name:title+'｜'+v.train,iso:sharedRailMemo.date+'T'+v.departure+':00+08:00',local:sharedRailMemo.date+' '+v.departure+'（中国時間）',type:'発券済み・運行状況は予約画面で再確認'});
  }
  return flights;
 }
+
 function countdownText(target,nowMs=Date.now()){
  const remaining=Date.parse(target)-nowMs;if(!Number.isFinite(remaining))return '時刻を確認してください';
  if(remaining<=0)return '出発時刻を過ぎました';
@@ -1781,7 +1782,7 @@ function countdownPanel(){
  const data=countdownTargets().sort((a,b)=>Date.parse(a.iso)-Date.parse(b.iso));
  return panel('<h2>⏳ 出発・乗車カウントダウン</h2><p class="muted">端末時刻から残り時間を計算。航空便の出発時刻は旅程登録値です（運航状況を自動取得するものではありません）。</p>'+
  data.map(t=>'<div class="countdown-card"><span class="time">'+esc(t.local)+'</span><strong>'+esc(t.name)+'</strong><div class="countdown-number" data-countdown-iso="'+esc(t.iso)+'">'+esc(countdownText(t.iso))+'</div><p class="muted">'+esc(t.type)+'</p></div>').join('')+
- '<p class="tiny-hint">'+(data.length===2?'高速鉄道は未予約です。予約済みの列車番号・発車時刻を「日程」の個人メモに保存すると、この端末にカウントダウンを表示します。':'高鉄の時刻は端末内の個人メモに基づきます。変更・遅延があれば最新の予約画面を確認してください。')+' 空港・駅には出発時刻より十分早く到着してください。</p>');
+ '<p class="tiny-hint">'+'鉄道時刻は発券済み共有情報に基づきます。変更・遅延があれば最新の予約画面を確認してください。'+' 空港・駅には出発時刻より十分早く到着してください。</p>');
 }
 function refreshCountdownNodes(){
  document.querySelectorAll('[data-countdown-iso]').forEach(n=>{n.textContent=countdownText(n.dataset.countdownIso)});
@@ -1795,12 +1796,12 @@ function spendingOverview(){
  const liveBudget=plannedBudget();const low=liveBudget.low*2,high=liveBudget.high*2;
  const pct=low>0?spent/low*100:0,remainingLow=low-spent,remainingHigh=high-spent;
  const progress=Math.min(100,Math.max(0,pct));
- return panel('<h2>📊 予算残高・消化率</h2><p class="muted">現地予算（2人分・航空券／宿泊費を除く）との比較</p>'+
+ return panel('<h2>📊 予算残高・消化率</h2><p class="muted">現地予算（2人分・航空券／宿泊費／鉄道代を除く）との比較</p>'+
  '<div class="spend-stats"><div><small>記録済みの支出</small><strong>'+fmtAmount(spent)+' 元</strong></div><div><small>2人分の計画予算</small><strong>'+fmtAmount(low)+'〜'+fmtAmount(high)+' 元</strong></div><div><small>予算残高（参考）</small><strong>'+fmtAmount(remainingLow)+'〜'+fmtAmount(remainingHigh)+' 元</strong></div></div>'+
  '<div class="spend-bar-label"><span>消化率（計画下限 '+fmtAmount(low)+' 元に対して）</span><strong>'+pct.toFixed(1)+'%</strong></div>'+
  '<div class="spend-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+Math.round(progress)+'" aria-label="予算消化率"><span style="width:'+progress.toFixed(1)+'%"></span></div>'+
  (pct>100?'<p class="hint">記録済み支出が予算下限を超えています。</p>':'')+
- '<p class="tiny-hint">同じ支出の二重登録に注意。航空券・宿泊費を登録した場合は計画予算との比較に含まれます。</p>');
+ '<p class="tiny-hint">鉄道代7,200円（2人）は別枠で確定済み。現地支出に重複登録しないでください。航空券・宿泊費も現地支出とは別管理を推奨します。</p>');
 }
 function openChineseShow(zh,pinyin,ja){
  const existing=document.getElementById('chineseShowOverlay');if(existing)existing.remove();
@@ -1842,30 +1843,29 @@ function visitPanel(i){
  return panel('<h2>📍 観光地の訪問記録</h2><p class="muted">チェックインは手動です。GPSによる自動判定は行いません。メモと訪問済み状態は端末内に保存。</p>'+spots.map(s=>{const key=progressKey(i,s.index),v=saved[key]||{};return '<div class="card"><strong>'+esc(s.name)+'</strong><p class="muted">'+esc(s.location)+'</p>'+cnEvent(es[s.index])+'<button type="button" class="ghost" data-visit="'+key+'">'+(v.done?'✓ 訪問済み（解除）':'訪問済みにする')+'</button><label class="wide">訪問メモ<input type="text" maxlength="160" data-visit-note="'+key+'" value="'+esc(v.note||'')+'" placeholder="例：景色がきれい、入園待ち20分"></label>'+(v.at?'<p class="muted">記録日時：'+esc(v.at)+'</p>':'')+'</div>'}).join(''));
 }
 function plannedBudget(){
- const base=budget.reduce((s,row)=>s+row[1],0),booking=get('rail-booking');
- const fare=(booking&&booking.status==='予約済み'&&Number(booking.price)>0&&Number.isFinite(Number(booking.price)))?Number(booking.price):null;
- const rail=fare===null?[180,300]:[fare,fare];
+ const base=budget.reduce((s,row)=>s+row[1],0),fareYen=railTotalYen()/2;
  const taxi=wuxiTaxiTotals().map(x=>x/2),station=SHANGHAI_STATION_TAXI.map(x=>x/2);
- return {base,rail,taxi,station,low:base+rail[0]+station[0]+taxi[0],high:base+rail[1]+station[1]+taxi[1],fare};
+ return {base,taxi,station,low:base+station[0]+taxi[0],high:base+station[1]+taxi[1],fareYen};
 }
+
 function budgetAssistantPanel(){
  const b=plannedBudget();
  return panel('<h2>🔄 旅程と連動する予算</h2><p class="muted">12/31 無錫3エリア周遊（恵山古鎮・三陽広場・南長街）</p>'+
- '<p>高鉄一等座：'+(b.fare===null?'未予約・往復180〜300元／人の仮置き':esc(b.fare)+'元／人（端末の予約メモ）')+' ／ 上海駅送迎：'+b.station[0]+'〜'+b.station[1]+'元／人 ／ 無錫タクシー4区間：'+b.taxi[0]+'〜'+b.taxi[1]+'元／人</p>'+
- '<p><strong>旅行全体：1人 '+b.low+'〜'+b.high+'元 ／ 2人 '+(b.low*2)+'〜'+(b.high*2)+'元</strong></p>'+
- '<p class="tiny-hint">景区券・昼食・土産は基本現地予算に含みます。鉄道運賃は発券後に更新してください。</p>');
+ '<p>上海駅送迎：'+b.station[0]+'〜'+b.station[1]+'元／人 ／ 無錫タクシー4区間：'+b.taxi[0]+'〜'+b.taxi[1]+'元／人</p>'+
+ '<p><strong>現地予算（鉄道代除く）：1人 '+fmt(b.low)+'〜'+fmt(b.high)+'元 ／ 2人 '+fmt(b.low*2)+'〜'+fmt(b.high*2)+'元</strong></p>'+
+ '<p><strong>鉄道代・別枠確定：1人 '+fmt(b.fareYen)+'円 ／ 2人 '+fmt(b.fareYen*2)+'円</strong></p>'+
+ '<p class="tiny-hint">景区券・昼食・土産は基本現地予算に含みます。鉄道運賃は円建て・発券済み、現地支出とは別管理です。</p>');
 }
+
 function offlineTravelCard(){
- const memo=get('rail-booking');const lines=[['宿泊先',hotel.zh+' ｜ '+hotel.address],['12/30 往路','JL891 関空10:15 → 浦東12:05'],['1/2 復路','JL894 浦東13:25 → 関空16:45'],['12/31 高鉄',memo.status==='予約済み'?(String(memo.outNum||'往路')+' '+String(memo.outDep||'時刻未入力')+'／'+String(memo.backNum||'復路')+' '+String(memo.backDep||'時刻未入力')):'一等座希望・未予約（12306で確認）'],['緊急','警察110／救急120／消防119（中国）']];
+ const lines=[['宿泊先',hotel.zh+' ｜ '+hotel.address],['12/30 往路','JL891 関空10:15 → 浦東12:05'],['1/2 復路','JL894 浦東13:25 → 関空16:45'],['12/31 鉄道・往路','T7088 上海10:05 → 無錫10:47 ／ '+sharedRailMemo.outbound.seat+' ／ '+sharedRailMemo.outbound.gate],['12/31 鉄道・復路','T7063 無錫17:19 → 上海18:18 ／ '+sharedRailMemo.inbound.seat+' ／ '+sharedRailMemo.inbound.gate],['鉄道運賃','発券済み・往復1人'+fmt(railTotalYen()/2)+'円／2人'+fmt(railTotalYen())+'円'],['緊急','警察110／救急120／消防119（中国）']];
  return panel('<h2>📴 オフライン旅行カード</h2><p class="muted">ホテル名・便名・中国語住所を1画面で確認。画面本体のキャッシュ保存後は通信なしで閲覧できます。外部リンクや地図はオンラインが必要です。</p>'+lines.map(([name,value])=>'<div class="card"><span class="time">'+esc(name)+'</span><strong>'+esc(value)+'</strong><button class="ghost" data-copyval="'+esc(value)+'">📋 コピー</button></div>').join('')+'<p class="tiny-hint">予約番号やパスポート番号など個人情報はアプリの公開ソースには記載しないでください。</p>');
 }
 function boardingAssistant(){
- const rail=get('rail-booking'),targets=[{label:'12/30 往路航空便（関空）',date:'2026-12-30',time:'10:15',offset:180},{label:'1/2 復路航空便（上海浦東）',date:'2027-01-02',time:'13:25',offset:180}];
- if(rail.status==='予約済み'&&rail.date==='2026-12-31'){
-  for(const [k,l] of [['out','12/31 上海→無錫'],['back','12/31 無錫→上海']])if(/^\d\d:\d\d$/.test(rail[k+'Dep']||''))targets.push({label:l+' '+(rail[k+'Num']||''),date:rail.date,time:rail[k+'Dep'],offset:45});
- }
+ const targets=[{label:'12/30 往路航空便（関空）',date:'2026-12-30',time:'10:15',offset:180},{label:'1/2 復路航空便（上海浦東）',date:'2027-01-02',time:'13:25',offset:180}];
+ for(const [label,v] of [['12/31 上海→無錫',sharedRailMemo.outbound],['12/31 無錫→上海',sharedRailMemo.inbound]])targets.push({label:label+' '+v.train,date:sharedRailMemo.date,time:v.departure,offset:45});
  function minus(time,mins){const parts=time.split(':').map(Number);let t=(parts[0]*60+parts[1]-mins+1440)%1440;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
- return panel('<h2>🚄✈️ 乗車・搭乗準備アシスト</h2><p class="muted">航空便は空港へ出発3時間前を目安、高鉄は45分前の駅到着を目安として表示。航空便の3時間前は空港への到着目安で、ホテル出発時刻ではありません。保安検査・運行情報を自動取得するものではありません。</p>'+targets.map(t=>'<div class="card"><strong>'+esc(t.label)+'</strong><p>出発 '+esc(t.time)+' ／ 到着目安 '+minus(t.time,t.offset)+'</p><p class="muted">出発まで '+esc(countdownText(t.date+'T'+t.time+':00'+(t.label.includes('関空')?'+09:00':'+08:00')))+'</p></div>').join('')+(targets.length===2?'<p class="hint">高速鉄道は未予約です。予約メモに往復の発車時刻を入力すると表示されます。</p>':''));
+ return panel('<h2>🚄✈️ 乗車・搭乗準備アシスト</h2><p class="muted">航空便は空港へ出発3時間前を目安、高鉄は45分前の駅到着を目安として表示。航空便の3時間前は空港への到着目安で、ホテル出発時刻ではありません。保安検査・運行情報を自動取得するものではありません。</p>'+targets.map(t=>'<div class="card"><strong>'+esc(t.label)+'</strong><p>出発 '+esc(t.time)+' ／ 到着目安 '+minus(t.time,t.offset)+'</p><p class="muted">出発まで '+esc(countdownText(t.date+'T'+t.time+':00'+(t.label.includes('関空')?'+09:00':'+08:00')))+'</p></div>').join(''));
 }
 
 const expandedSectionState=Object.create(null); // Preserve expanded panels during in-page updates without changing saved trip data.
@@ -1891,7 +1891,7 @@ function render(){const preserveScroll=lastRenderedPage===page&&!!document.getEl
 if(page==='home'&&selectedTrip()!==MAIN_TRIP){html=installHelpPanel()+panel('<h2>✈️ '+esc(currentTrip().title)+'</h2><p>'+esc(currentTrip().start)+'〜'+esc(currentTrip().end)+'</p><p class="muted">この旅行は端末内に保存されます。上海旅行への切替は「管理」から行えます。</p>')+todayPanel()+panel('<button class="ghost" id="customHomeSchedule">旅行の日程を見る</button>');}
 if(page==='home'&&selectedTrip()===MAIN_TRIP){html=panel('<span class="tag">友人との上海旅行</span><h2 style="margin-top:12px">旅のしおり</h2><p class="intro">豫園の路地、上海の近代史、外灘の夜景。4日間の旅程と準備をこのページにまとめました。</p><p><strong>往路：</strong>12/30 JL891 関空 10:15 → 上海浦東 12:05（現地時刻）</p><p><strong>復路：</strong>1/2 JL894 上海浦東 13:25 → 関空 16:45（日本時刻）</p>')+hotelPanel()+installHelpPanel()+panel('<h2>4日間の見どころ</h2>'+days.map((d,i)=>`<div class="card"><span class="time">DAY ${i+1} · ${d.date}</span><strong>${yuyuanDayName(i)}</strong></div>`).join('')+'<button class="ghost" onclick="jump(\'schedule\')">詳しい旅程を見る →</button>')+panel('<h2>旅の準備・予算</h2><p class="intro">旅行準備の持ち物と、12月31日無錫日帰り・帰国日朝食も含めた現地予算を確認できます。</p><button class="ghost" onclick="jump(\'packing\')">持ち物チェックリストへ →</button>　<button class="ghost" onclick="jump(\'budget\')">現地予算を見る →</button><p style="margin-top:15px"><button class="ghost" onclick="jump(\'knowledge\')">🛂 入国カードの書き方・中国旅行ガイド →</button></p>');}
 if(page==='schedule'&&selectedTrip()!==MAIN_TRIP){html=customSchedulePanel();}
-if(page==='schedule'&&selectedTrip()===MAIN_TRIP){html=panel('<h2>日別スケジュール</h2><div class="segment">'+days.map((d,i)=>`<button class="${i===day?'active':''}" data-day="${i}">${d.date}</button>`).join('')+'</div>'+(typeof bookingVaultScheduleMarkup==='function'?bookingVaultScheduleMarkup(day):'')+(day===0||day===2?yuyuanPlanSelector():'')+'<h3>'+yuyuanDayName(day)+'</h3>'+yuyuanEvents(day).map(e=>`<div class="card"><span class="time">${esc(e[0])}</span><strong>${esc(e[1])}</strong>${e[2]?`<p class="muted">${esc(e[2])}</p>`:''}${cnEvent(e)}${e[3]?`${mapPickButton(e[3],'地図アプリを選ぶ')}`:''}</div>`).join(''))+(day===0?hotelPanel()+transitPanel():day===1?wuxiDayGuidePanel()+railBookingPanel():day===3?returnPanel():'')+itineraryProgressPanel(day)+visitPanel(day)+panel('<div class="hint">年末年始の施設開館・予約・入場制限、12/31の外灘の通行規制は直前に確認してください。記載時刻は計画であり予約確定ではありません。</div>');}
+if(page==='schedule'&&selectedTrip()===MAIN_TRIP){html=panel('<h2>日別スケジュール</h2><div class="segment">'+days.map((d,i)=>`<button class="${i===day?'active':''}" data-day="${i}">${d.date}</button>`).join('')+'</div>'+(typeof bookingVaultScheduleMarkup==='function'?bookingVaultScheduleMarkup(day):'')+(day===0||day===2?yuyuanPlanSelector():'')+'<h3>'+yuyuanDayName(day)+'</h3>'+yuyuanEvents(day).map(e=>`<div class="card"><span class="time">${esc(e[0])}</span><strong>${esc(e[1])}</strong>${e[2]?`<p class="muted">${esc(e[2])}</p>`:''}${cnEvent(e)}${e[3]?`${mapPickButton(e[3],'地図アプリを選ぶ')}`:''}</div>`).join(''))+(day===0?hotelPanel()+transitPanel():day===1?wuxiDayGuidePanel()+railBookingPanel():day===3?returnPanel():'')+itineraryProgressPanel(day)+visitPanel(day)+panel('<div class="hint">年末年始の施設開館・予約・入場制限、12/31の外灘の通行規制は直前に確認してください。発券済みの列車以外の記載時刻は計画です。列車の改札・運行状況は当日再確認してください。</div>');}
 if(page==='packing'&&selectedTrip()!==MAIN_TRIP){html=panel('<h2>✅ 持ち物</h2><p>この旅行の持ち物チェックは旅行管理機能の次段階で追加します。上海版のチェックリストは保持されています。</p>');}
 if(page==='packing'&&selectedTrip()===MAIN_TRIP){let state=get('packing');let total=categories.flatMap(x=>x[1]).length;let done=categories.flatMap(x=>x[1]).filter(x=>state[x]).length;html=panel(`<div class="groupHead"><h2>持ち物チェック</h2><span class="tag">${done} / ${total} 準備済み</span></div><div class="progress" role="progressbar" aria-valuenow="${done}" aria-valuemax="${total}"><div class="fill" style="width:${done/total*100}%"></div></div><p class="muted">準備率 ${Math.round(done/total*100)}%</p><p class="muted">チェックはこの端末のブラウザ内に保存されます。友人のチェックとは連動しません。</p>`)+categories.map(([title,items])=>panel(`<div class="groupHead"><h2>${title}</h2><span class="muted">${items.filter(x=>state[x]).length}/${items.length}</span></div>`+items.map(x=>`<label class="checkrow"><input type="checkbox" data-pack="${esc(x)}" ${state[x]?'checked':''}><span class="${state[x]?'checked':''}">${esc(x)}</span></label>`).join(''))).join('')+panel('<button class="ghost" id="resetPacking">すべてのチェックを解除</button>');}
 if(page==='food'&&selectedTrip()!==MAIN_TRIP){html=panel('<h2>🥟 グルメ</h2><p>上海旅行向けのグルメガイドです。上海に切り替えると確認できます。</p>');}
@@ -2255,4 +2255,4 @@ compactTopButtonSetup();
 // The 13-tab bar itself exposes emergency and settings; no duplicate pinned overlays.
 const obsoletePinned=document.getElementById('compactPinnedActions');if(obsoletePinned)obsoletePinned.remove();
 
-</script><script src="./travel-tools.js?v=2.10.3"></script><script src="./booking-vault.js?v=2.11.0"></script></body></html>
+</script><script src="./travel-tools.js?v=2.14.6"></script><script src="./booking-vault.js?v=2.11.0"></script></body></html>

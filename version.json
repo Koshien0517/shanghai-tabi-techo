@@ -1,6 +1,6 @@
 {
-  "version": "2.14.5",
-  "releasedAt": "2026-12-16",
+  "version": "2.14.6",
+  "releasedAt": "2026-12-17",
   "features": [
     "update-check",
     "today-and-next",
@@ -44,7 +44,6 @@
     "visit-japan-web-return-guide",
     "wuxi-day-trip-17-step-itinerary",
     "wuxi-jichang-garden-guide",
-    "first-class-rail-unbooked-budget-planning",
     "wuxi-balanced-route-dec31",
     "wuxi-linked-transport-and-budget-recalculation",
     "wuxi-optional-sanfengqiao-and-food-guide",
@@ -117,7 +116,6 @@
     "home-quick-actions-four-destinations",
     "unified-visual-heading-card-button-hierarchy",
     "dec-31-wuxi-three-area-huishan-sanyang-nanchang",
-    "wuxi-rail-targets-0940-1800-unbooked",
     "wuxi-three-area-linked-budget",
     "global-decorated-heading-overlap-fix",
     "mobile-card-button-text-wrapping",
@@ -126,7 +124,6 @@
     "wuxi-transport-chinese-taxi-memos",
     "wuxi-linked-transport-budget-two-person-split",
     "jan1-fixed-yuyuan-and-90min-first-congress",
-    "dec31-short-wuxi-g7279-provisional",
     "recommended-modes-per-leg",
     "daily-budget-linked-to-itinerary",
     "admissions-itemized-280-yuan",
@@ -143,6 +140,10 @@
     "jp-chain-panel-collapsed-by-default",
     "separate-chinese-place-name-address-copy",
     "itinerary-and-food-destination-addresses",
-    "all-food-chain-reference-branch-addresses-and-sources"
+    "all-food-chain-reference-branch-addresses-and-sources",
+    "dec31-t7088-t7063-confirmed-second-class",
+    "dec31-wuxi-6h32m-linked-schedule",
+    "confirmed-jpy-rail-fare-separate-from-local-budget",
+    "confirmed-rail-countdown-boarding-offline-and-pdf"
   ]
 }
