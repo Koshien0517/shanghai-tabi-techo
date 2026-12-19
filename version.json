@@ -1,6 +1,6 @@
 {
-  "version": "2.14.6",
-  "releasedAt": "2026-12-17",
+  "version": "2.14.7",
+  "releasedAt": "2026-12-20",
   "features": [
     "update-check",
     "today-and-next",
@@ -144,6 +144,9 @@
     "dec31-t7088-t7063-confirmed-second-class",
     "dec31-wuxi-6h32m-linked-schedule",
     "confirmed-jpy-rail-fare-separate-from-local-budget",
-    "confirmed-rail-countdown-boarding-offline-and-pdf"
+    "confirmed-rail-countdown-boarding-offline-and-pdf",
+    "jan1-laoximen-confirmed-walking-route",
+    "optional-huangpu-night-cruise-separate-budget",
+    "laoximen-cruise-destination-copy-and-pdf"
   ]
 }
