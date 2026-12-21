@@ -1,6 +1,6 @@
 {
-  "version": "2.14.7",
-  "releasedAt": "2026-12-20",
+  "version": "2.14.8",
+  "releasedAt": "2026-12-21",
   "features": [
     "update-check",
     "today-and-next",
@@ -147,6 +147,9 @@
     "confirmed-rail-countdown-boarding-offline-and-pdf",
     "jan1-laoximen-confirmed-walking-route",
     "optional-huangpu-night-cruise-separate-budget",
-    "laoximen-cruise-destination-copy-and-pdf"
+    "laoximen-cruise-destination-copy-and-pdf",
+    "jan1-selectable-yangtze-route",
+    "yangtze-route-linked-budget-pdf-and-progress",
+    "yangtze-chinese-map-taxi-address"
   ]
 }
