@@ -1,5 +1,5 @@
 {
-  "version": "2.14.9",
+  "version": "2.14.10",
   "releasedAt": "2026-12-23",
   "features": [
     "update-check",
@@ -153,6 +153,8 @@
     "yangtze-chinese-map-taxi-address",
     "jan1-super-brand-mall-shopping-both-routes",
     "shopping-floor-directory-and-alternative-malls",
-    "shopping-map-taxi-search-pdf-and-discretionary-budget"
+    "shopping-map-taxi-search-pdf-and-discretionary-budget",
+    "jan1-yida-shop-confirmed-30-minutes-both-routes",
+    "yida-souvenir-guide-and-pdf-110-minutes"
   ]
 }
