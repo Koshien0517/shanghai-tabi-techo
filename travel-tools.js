@@ -2,7 +2,7 @@
 function travelToolsPanel(){
  return coreTaxiLocationPanel()+
  panel('<h2>🌦️ 上海・無錫の天気予報</h2><p class="muted">直近7日間のみ表示。年末年始の予報は旅行が近づいてから確認してください。通信が必要です。</p><div class="segment"><button class="ghost" data-weather="shanghai">上海の予報</button><button class="ghost" data-weather="wuxi">無錫の予報</button></div><div id="weatherResult" role="status">都市を選択すると予報を取得します。</div><p class="tiny-hint">提供：<a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>。予報は最新の実測値や警報ではありません。</p>')+
- panel('<h2>📄 旅程PDF出力</h2><p class="muted">1/1の選択中の旅程（長江あり／なし・豫園商城60分）、任意の黄浦江遊覧船、発券済みの無錫往復列車・最新の計画予算を含む印刷版を作ります。「印刷」画面で「PDFとして保存」を選択してください。</p><button class="ghost" id="printTravelPlan">印刷・PDF保存画面を開く</button>');
+ panel('<h2>📄 旅程PDF出力</h2><p class="muted">1/1の選択中の旅程（確定・南京東路／参考・長江・豫園商城60分）、任意の黄浦江遊覧船、発券済みの無錫往復列車・最新の計画予算を含む印刷版を作ります。「印刷」画面で「PDFとして保存」を選択してください。</p><button class="ghost" id="printTravelPlan">印刷・PDF保存画面を開く</button>');
 }
 function weatherDescription(code){
  if(code===0)return '快晴';if([1,2].includes(code))return '晴れ・時々曇り';if(code===3)return '曇り';if([45,48].includes(code))return '霧';if([51,53,55,56,57].includes(code))return '霧雨';if([61,63,65,66,67,80,81,82].includes(code))return '雨';if([71,73,75,77,85,86].includes(code))return '雪';if([95,96,99].includes(code))return '雷雨';return '不明';
