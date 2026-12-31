@@ -1,6 +1,6 @@
 {
-  "version": "2.14.11",
-  "releasedAt": "2026-12-30",
+  "version": "2.14.12",
+  "releasedAt": "2026-12-31",
   "features": [
     "update-check",
     "today-and-next",
@@ -158,6 +158,10 @@
     "yida-souvenir-guide-and-pdf-110-minutes",
     "metro-line-boarding-alighting-and-transfer-stations",
     "metro-details-always-visible-in-compact-itinerary-and-pdf",
-    "yuyuan-hotel-exit-7"
+    "yuyuan-hotel-exit-7",
+    "jan1-no-laoximen-or-lujiazui-shopping",
+    "jan1-yuyuan-mall-60-minutes-both-routes",
+    "jan1-yangtze-0915-departure",
+    "jan1-early-tower-direct-metro"
   ]
 }
